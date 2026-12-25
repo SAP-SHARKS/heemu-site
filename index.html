@@ -4,7 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Heemu - Turn Screen Time Into Hasanat</title>
-<meta name="description" content="Transform mindless scrolling into meaningful worship. Heemu intervenes when you open distracting apps with Dhikr counters and Quran verses.">
+<meta name="description" content="Download Heemu for iPhone and Android. Turn distracting app openings into mindful Quran and Dhikr pauses, with step-by-step setup guides.">
+<link rel="canonical" href="https://www.heemu.org/">
+<link rel="icon" href="favicon/favicon.ico">
+<meta property="og:title" content="Heemu — A mindful pause before your next scroll">
+<meta property="og:description" content="Available for iPhone and Android. Download Heemu and follow the screenshot setup guide.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.heemu.org/">
+<meta property="og:image" content="https://www.heemu.org/social/og-image-1200x630.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -529,32 +536,6 @@ input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24p
 .store-badge-text { display: flex; flex-direction: column; text-align: left; line-height: 1.1; }
 .store-badge-small { font-size: 11px; color: rgba(255, 255, 255, 0.85); font-weight: 400; letter-spacing: 0.3px; margin-bottom: 2px; }
 .store-badge-large { font-size: 19px; color: #FFFFFF; font-weight: 600; letter-spacing: -0.2px; }
-.badge-soon-tag { position: absolute; top: -8px; right: -8px; background: var(--accent); color: white; font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 100px; letter-spacing: 1px; text-transform: uppercase; box-shadow: 0 4px 12px rgba(251, 146, 60, 0.45); z-index: 2; animation: pulseGold 2s ease-in-out infinite; }
-@keyframes pulseGold { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
-
-/* MODAL */
-.modal-overlay { position: fixed; inset: 0; background: rgba(31, 41, 55, 0.6); backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 20px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
-.modal-overlay.active { opacity: 1; pointer-events: auto; }
-.modal-box { background: var(--cream); border-radius: 24px; padding: 40px 32px; max-width: 420px; width: 100%; text-align: center; position: relative; transform: scale(0.9) translateY(20px); transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); box-shadow: 0 30px 80px rgba(0,0,0,0.3); }
-.modal-overlay.active .modal-box { transform: scale(1) translateY(0); }
-.modal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; background: rgba(31, 41, 55, 0.08); border: none; font-size: 18px; cursor: pointer; color: var(--ink); display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
-.modal-close:hover { background: rgba(31, 41, 55, 0.15); transform: rotate(90deg); }
-.modal-icon-wrap { width: 80px; height: 80px; background: linear-gradient(135deg, var(--emerald-light), rgba(110, 231, 183, 0.2)); border-radius: 24px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; }
-.modal-title { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
-.modal-title em { font-style: italic; color: var(--emerald); }
-.modal-text { font-size: 15px; color: var(--ink-soft); line-height: 1.6; margin-bottom: 24px; }
-.modal-arabic { font-family: 'Amiri', serif; font-size: 20px; color: var(--olive-deep); margin: 16px 0 8px; direction: rtl; }
-.modal-arabic-trans { font-size: 12px; color: var(--muted); font-style: italic; margin-bottom: 20px; }
-.modal-notify-form { display: flex; gap: 8px; margin-top: 8px; }
-.modal-input { flex: 1; padding: 14px 16px; border: 1.5px solid rgba(31, 41, 55, 0.15); border-radius: 12px; background: white; font-family: inherit; font-size: 14px; color: var(--ink); transition: border-color 0.2s; }
-.modal-input:focus { outline: none; border-color: var(--emerald); }
-.modal-input::placeholder { color: var(--muted); }
-.modal-notify-btn { padding: 14px 22px; background: var(--emerald); color: white; border: none; border-radius: 12px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
-.modal-notify-btn:hover { background: var(--olive-deep); }
-.modal-success { background: var(--emerald-light); border: 1px solid var(--emerald); color: var(--olive-deep); padding: 14px; border-radius: 12px; font-size: 14px; font-weight: 500; margin-top: 12px; display: none; }
-.modal-success.show { display: block; animation: fadeUp 0.4s ease; }
-@media (max-width: 480px) { .modal-notify-form { flex-direction: column; } }
-
 /* FAQ */
 .faq-section { padding: 100px 32px; position: relative; z-index: 2; }
 .faq-container { max-width: 800px; margin: 0 auto; }
@@ -589,6 +570,29 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
 @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
 .reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* Setup links stay visible on smaller phones. */
+:focus-visible { outline: 3px solid #B94D18; outline-offset: 4px; }
+html { scroll-padding-top: 100px; }
+.store-badge-btn { text-decoration: none; }
+.nav-links { gap: 22px; }
+.nav-guide { font-weight: 700 !important; color: var(--olive-deep) !important; }
+.setup-section { padding: 64px 32px; position: relative; z-index: 2; background: var(--cream-deep); }
+.setup-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.setup-card { display: flex; align-items: flex-start; gap: 20px; background: white; padding: 28px; border: 1px solid var(--line); border-radius: 20px; color: var(--ink); text-decoration: none; }
+.setup-card img { flex-shrink: 0; object-fit: contain; }
+.setup-card h3 { font-size: 21px; margin-bottom: 8px; }
+.setup-card p { color: var(--ink-soft); font-size: 15px; margin-bottom: 16px; }
+.setup-card span { color: var(--olive-deep); font-weight: 700; font-size: 14px; }
+.setup-card:hover { border-color: var(--olive-deep); }
+.download-guide-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; }
+.download-guide-links a { color: white; text-underline-offset: 4px; }
+.download-content .download-compatibility { font-size: 13px; margin: 16px 0 0; }
+@media(max-width:1050px) { .nav-links a:not(.nav-cta):not(.nav-guide) { display: none; } .nav-links a.nav-guide { display: inline-block; } }
+@media(max-width:968px) { .download-guide-links { justify-content: center; } }
+@media(max-width:600px) { .setup-cards { grid-template-columns: 1fr; } .setup-section { padding: 40px 20px; } .setup-card { padding: 24px; gap: 16px; } }
+@media(max-width:480px) { .nav-container { padding: 0 16px; gap: 8px; } .nav-links { gap: 10px; } .nav-links a { font-size: 12px; } .nav-cta { padding: 8px 10px; } .logo { font-size: 20px; gap: 8px; } .logo-img { width: 28px; height: 28px; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
 </style>
 </head>
 <body>
@@ -598,7 +602,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
 <!-- NAV — real app logo -->
 <nav>
   <div class="nav-container">
-    <a href="#" class="logo">
+    <a href="index.html" class="logo">
       <img src="favicon/apple-touch-icon-180.png" alt="Heemu" class="logo-img">
       Heemu
     </a>
@@ -608,7 +612,8 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
       <a href="#gallery">Gallery</a>
       <a href="#accessibility">Accessibility</a>
       <a href="#faq">FAQ</a>
-      <a href="#download" class="nav-cta">Download free</a>
+      <a href="setup-ios.html" class="nav-guide">iPhone setup</a>
+      <a href="#download" class="nav-cta">Download</a>
     </div>
   </div>
 </nav>
@@ -619,13 +624,13 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
     <div class="hero-grid">
       <div>
         <div style="font-size:13px;color:var(--muted);font-style:italic;margin-bottom:16px;animation:fadeUp 0.8s ease both;">The same phone. A different akhirah.</div>
-        <h1>You'll unlock your phone <span class="accent">96 times</span> today.</h1>
+        <h1>A mindful pause before your next <span class="accent">scroll</span>.</h1>
         <p class="hero-description">
-          What if 96 times today, you read an ayah? Heemu gently intercepts distracting apps and replaces each moment with Quran or Dhikr. Small pauses. Lasting habits.
+          Make room for Quran or Dhikr before opening an app you have connected to Heemu. Pause, reflect, then choose your next step. Available for iPhone and Android.
         </p>
         <div class="hero-cta-group">
-          <a href="#download" class="btn-primary">Download free &rarr;</a>
-          <a href="#how-it-works" class="btn-secondary">See How It Works</a>
+          <a href="#download" class="btn-primary">Download Heemu &rarr;</a>
+          <a href="setup-ios.html" class="btn-secondary">iPhone setup guide &rarr;</a>
         </div>
       </div>
       <div class="phone-mockup-wrapper">
@@ -637,42 +642,34 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
   </div>
 </section>
 
-<!-- STATS BAR -->
-<section class="stats-bar">
-  <div class="stats-grid">
-    <div class="stat-card">
-      <div class="stat-number">~57%</div>
-      <div class="stat-label">fewer mindless app openings</div>
-      <div class="stat-sub">peer reviewed research on mindful pause interventions</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-number">2+ hrs</div>
-      <div class="stat-label">reclaimed every day</div>
-      <div class="stat-sub">turn distraction time into dhikr and Quran time</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-number">Zero</div>
-      <div class="stat-label">tracking, ads, or data selling</div>
-      <div class="stat-sub">we never record which apps you open, and we never sell your data</div>
-    </div>
+<!-- PRODUCT BENEFITS -->
+<section class="stats-bar" aria-label="Heemu features"><div class="stats-grid">
+  <div class="stat-card"><div class="stat-number">Quran</div><div class="stat-label">a moment to reflect</div><div class="stat-sub">Read an ayah during a mindful pause.</div></div>
+  <div class="stat-card"><div class="stat-number">Dhikr</div><div class="stat-label">remember throughout your day</div><div class="stat-sub">Choose your preferred pause mode in Settings.</div></div>
+  <div class="stat-card"><div class="stat-number">Your choice</div><div class="stat-label">continue or step away</div><div class="stat-sub">Choose what happens after your pause.</div></div>
+</div></section>
+<section class="setup-section" id="setup"><div class="section-container">
+  <div class="section-eyebrow">Get connected</div>
+  <h2 class="section-title">Installed Heemu? <span class="accent">Start here.</span></h2>
+  <p class="section-subtitle">Follow the guide for your phone, with real screenshots and a final pause test.</p>
+  <div class="setup-cards">
+    <a class="setup-card" href="setup-ios.html"><img src="screenshots/apple-icon.png" width="32" height="32" alt=""><div><h3>iPhone setup guide</h3><p>Connect an app using Apple Shortcuts. Separate instructions for iOS 16 and newer versions.</p><span>View iPhone steps →</span></div></a>
+    <a class="setup-card" href="setup-android.html"><img src="screenshots/google-play-icon.png" width="32" height="32" alt=""><div><h3>Android setup guide</h3><p>Set up the permissions used for mindful pauses and optional screen-time statistics.</p><span>View Android steps →</span></div></a>
   </div>
-  <div class="stats-disclaimer">
-    *Based on peer reviewed research from the Max-Planck Institute on app pause interventions. Individual results will vary with consistent use.
-  </div>
-</section>
+</div></section>
 
 <!-- HOW IT WORKS — text first, phone second (works desktop + mobile) -->
 <section class="section" id="how-it-works">
   <div class="section-container">
     <div class="section-eyebrow">How It Works</div>
-    <h2 class="section-title">A mindful pause before every <span class="accent">distraction</span>.</h2>
+    <h2 class="section-title">A mindful pause before connected <span class="accent">apps</span>.</h2>
     <p class="section-subtitle">A simple three step process that transforms autopilot scrolling into intentional moments of remembrance.</p>
     <div class="hiw-steps-grid">
       <div class="hiw-step">
         <div class="hiw-step-info">
           <div class="hiw-step-number">01</div>
           <h3 class="hiw-step-title">Choose your distractions</h3>
-          <p class="hiw-step-desc">Pick the apps that steal your time. Instagram, TikTok, YouTube, or anything else. You are in full control.</p>
+          <p class="hiw-step-desc">Choose apps such as Instagram, TikTok or YouTube. On iPhone, connect one supported app per Shortcuts automation using the iPhone guide.</p>
         </div>
         <div class="hiw-step-phone">
           <div class="hiw-phone-frame">
@@ -684,7 +681,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
         <div class="hiw-step-info">
           <div class="hiw-step-number">02</div>
           <h3 class="hiw-step-title">Heemu intervenes</h3>
-          <p class="hiw-step-desc">When you open a distracting app, you see a calming Dhikr counter or a verse from the Quran instead.</p>
+          <p class="hiw-step-desc">Opening a connected app can start a Quran or Dhikr pause, according to your Heemu settings and chosen cooldown.</p>
         </div>
         <div class="hiw-step-phone">
           <div class="hiw-phone-frame">
@@ -988,14 +985,14 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
   <div class="calculator-container">
     <div class="section-eyebrow">Hasanat Calculator</div>
     <h2 class="section-title">How much can you earn?</h2>
-    <p class="section-subtitle">Move the slider and see the reward of consistent small acts.</p>
+    <p class="section-subtitle">An illustration of a reading habit, using adjustable assumptions. This is not a measurement of your use or a guarantee of reward.</p>
     <div class="calc-box">
       <div class="calc-slider-wrap">
-        <p class="calc-slider-label">You unlock your phone <strong id="unlockCount">96</strong> times per day</p>
+        <label class="calc-slider-label" for="unlockSlider">Assumed phone unlocks per day: <strong id="unlockCount">96</strong></label>
         <input type="range" id="unlockSlider" min="20" max="200" value="96" oninput="updateCalc(this.value)">
       </div>
       <div class="calc-result">
-        <div class="calc-number" id="hasanatNum">25,228,800</div>
+        <div class="calc-number" id="hasanatNum" aria-live="polite">25,185,000</div>
         <div class="calc-unit">hasanat per year</div>
       </div>
       <p class="calc-footnote">Based on: 1 letter = 10 hasanat (Tirmidhi 2910, sahih). 1 ayah = approx. 30 letters = 300 hasanat. 15 second pause, 80% of unlocks on distracting apps. Default 96 unlocks/day gives approx. 25M hasanat/year.</p>
@@ -1029,7 +1026,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
             </div>
           </div>
         </a>
-        <button type="button" class="store-badge-btn" onclick="showComingSoon('apple')">
+        <a href="https://apps.apple.com/app/id6814094625" class="store-badge-btn" target="_blank" rel="noopener noreferrer" aria-label="Download Heemu on the App Store">
           <div class="store-badge-content">
             <img src="screenshots/apple-icon.png" alt="" class="store-badge-icon store-badge-icon-apple">
             <div class="store-badge-text">
@@ -1037,9 +1034,10 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
               <div class="store-badge-large">App Store</div>
             </div>
           </div>
-          <span class="badge-soon-tag">Soon</span>
-        </button>
+        </a>
       </div>
+      <div class="download-guide-links"><a href="setup-ios.html">iPhone setup guide →</a><a href="setup-android.html">Android setup guide →</a></div>
+      <p class="download-compatibility">iPhone: iOS 16.4 or later. Install the latest Heemu version before following the setup guide.</p>
     </div>
     <div style="display:flex;justify-content:center;align-items:center;">
       <div class="phone" style="transform:rotate(-4deg);">
@@ -1127,7 +1125,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
     <h2 class="section-title">Frequently <span class="accent">asked</span>.</h2>
     <details class="faq-item">
       <summary class="faq-question">Is Heemu free?</summary>
-      <p class="faq-answer">Yes. Heemu is free to download and use, with no ads and no data selling. We built it as a sadaqah jariyah for the Ummah.</p>
+      <p class="faq-answer">Heemu is free to download. Check the current App Store or Google Play listing for availability and any purchase details.</p>
     </details>
     <details class="faq-item">
       <summary class="faq-question">Does Heemu track what I do on my phone?</summary>
@@ -1139,11 +1137,11 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
     </details>
     <details class="faq-item">
       <summary class="faq-question">Will this work on iPhone?</summary>
-      <p class="faq-answer">We're currently focused on Android. iOS has stricter limitations due to Apple's policies. We're exploring an iOS version using Screen Time APIs. Sign up for updates to be first to know.</p>
+      <p class="faq-answer">Yes. Heemu is available on the <a href="https://apps.apple.com/app/id6814094625">App Store</a> for iOS 16.4 or later. The mindful-pause setup uses a personal automation in Apple Shortcuts for each supported app. Follow our <a href="setup-ios.html">iPhone screenshot guide</a> to connect it.</p>
     </details>
     <details class="faq-item">
       <summary class="faq-question">Can I choose which apps to limit?</summary>
-      <p class="faq-answer">Yes. You have full control. During setup you choose exactly which apps trigger the intervention. You can change this list anytime in Settings.</p>
+      <p class="faq-answer">Yes. On Android, choose your apps in Heemu. On iPhone, choose a supported app and create its matching Shortcuts automation. Keep one enabled Heemu automation per app. Your Quran / Dhikr mode and cooldown are managed in Heemu Settings.</p>
     </details>
     <details class="faq-item">
       <summary class="faq-question">What if I really need to use a limited app?</summary>
@@ -1161,7 +1159,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
   <div class="footer-container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#" class="logo">
+        <a href="index.html" class="logo">
           <img src="favicon/apple-touch-icon-180.png" alt="Heemu" class="logo-img">
           Heemu
         </a>
@@ -1183,7 +1181,7 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
         </a>
         <a href="setup-ios.html" class="footer-platform-link">
           <img src="screenshots/apple-icon.png" alt="Apple" class="footer-platform-icon footer-platform-icon-apple">
-          <span>iOS Setup <em>(Soon)</em></span>
+          <span>iOS Setup</span>
         </a>
       </div>
       <div class="footer-col">
@@ -1201,23 +1199,6 @@ footer { padding: 60px 32px 40px; background: var(--ink); color: var(--cream); p
   </div>
 </footer>
 
-<!-- MODAL -->
-<div class="modal-overlay" id="comingSoonModal" onclick="if(event.target===this)closeModal()">
-  <div class="modal-box">
-    <button type="button" class="modal-close" onclick="closeModal()">&#x2715;</button>
-    <div class="modal-icon-wrap" id="modalIconWrap"></div>
-    <h3 class="modal-title">Launching <em>soon</em>, inshaAllah</h3>
-    <p class="modal-text" id="modalText">We're putting the finishing touches on Heemu. Be the first to know when we launch.</p>
-    <div class="modal-arabic">&#x648;&#x64E;&#x642;&#x64F;&#x644;&#x652; &#x631;&#x64E;&#x651;&#x628;&#x650; &#x632;&#x650;&#x62F;&#x652;&#x646;&#x650;&#x64A; &#x639;&#x650;&#x644;&#x652;&#x645;&#x64B;&#x627;</div>
-    <p class="modal-arabic-trans">"My Lord, increase me in knowledge." - Ta-Ha 20:114</p>
-    <form class="modal-notify-form" onsubmit="handleNotifySubmit(event)">
-      <input type="email" class="modal-input" id="notifyEmail" placeholder="your@email.com" required>
-      <button type="submit" class="modal-notify-btn">Notify Me</button>
-    </form>
-    <div class="modal-success" id="modalSuccess">JazakAllah Khair! We'll email you the moment we launch.</div>
-  </div>
-</div>
-
 <script>
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
@@ -1226,37 +1207,14 @@ document.querySelectorAll('.hiw-step, .feature-block-content, .gallery-item, .fa
 
 function updateCalc(val) {
   document.getElementById('unlockCount').textContent = val;
-  const ayat = Math.floor(val * 0.8 * (15/5));
+  const count = Number(val);
+  const ayat = Math.floor(count * 0.8 * (15/5));
   const hasanat = ayat * 300 * 365;
   document.getElementById('hasanatNum').textContent = hasanat.toLocaleString();
 }
 
-const modal = document.getElementById('comingSoonModal');
-const modalIconWrap = document.getElementById('modalIconWrap');
-const modalText = document.getElementById('modalText');
-const modalSuccess = document.getElementById('modalSuccess');
-const notifyEmail = document.getElementById('notifyEmail');
-
-function showComingSoon(store) {
-  modalIconWrap.innerHTML = store === 'play'
-    ? '<img src="screenshots/google-play-icon.png" style="width:48px;height:48px;object-fit:contain;">'
-    : '<img src="screenshots/apple-icon.png" style="width:42px;height:42px;object-fit:contain;">';
-  modalText.textContent = store === 'play'
-    ? "We're putting the finishing touches on Heemu. Be the first to know when we launch on Google Play."
-    : "We're working on bringing Heemu to iPhone. Drop your email and we'll let you know the moment it's on the App Store.";
-  modalSuccess.classList.remove('show');
-  notifyEmail.value = '';
-  modal.classList.add('active');
-  document.body.style.overflow = 'hidden';
-}
-function closeModal() { modal.classList.remove('active'); document.body.style.overflow = ''; }
-function handleNotifySubmit(e) {
-  e.preventDefault();
-  modalSuccess.classList.add('show');
-  notifyEmail.value = '';
-  setTimeout(closeModal, 2400);
-}
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+updateCalc(document.getElementById('unlockSlider').value);
 </script>
 </body>
 </html>
+

@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "captured": "2026-12-25",
+  "images": [
+    {
+      "id": "personal-automation",
+      "file": "personal-automation.webp",
+      "step": 0,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.06,
+          0.38,
+          0.88,
+          0.085
+        ]
+      ],
+      "caption": {
+        "en": "Tap Create Personal Automation.",
+        "ur": "Create Personal Automation دبائیں۔",
+        "bn": "Create Personal Automation চাপুন।"
+      },
+      "sha256": "a66867921654a91b534c38abe5429a9c9dcc92cc40bd5448f67f1b33b5f641d1"
+    },
+    {
+      "id": "app-trigger",
+      "file": "app-trigger.webp",
+      "step": 1,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.05,
+          0.42,
+          0.9,
+          0.15
+        ]
+      ],
+      "caption": {
+        "en": "Scroll down and choose App.",
+        "ur": "نیچے جا کر App منتخب کریں۔",
+        "bn": "নিচে গিয়ে App বেছে নিন।"
+      },
+      "sha256": "f56daeac245c447a508fc65ede1906010e4475f674504511c5d633fbfd33c150"
+    },
+    {
+      "id": "choose-app",
+      "file": "choose-app.webp",
+      "step": 1,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.7,
+          0.35,
+          0.23,
+          0.06
+        ]
+      ],
+      "caption": {
+        "en": "Tap Choose and select one app.",
+        "ur": "Choose دبائیں اور ایک ایپ منتخب کریں۔",
+        "bn": "Choose চেপে একটি অ্যাপ বেছে নিন।"
+      },
+      "sha256": "f7429d26a382bb720bc60e06976f796ad0ded5a592775438a08d4c810cef6857"
+    },
+    {
+      "id": "app-selected",
+      "file": "app-selected.webp",
+      "step": 1,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.05,
+          0.34,
+          0.9,
+          0.08
+        ],
+        [
+          0.13,
+          0.48,
+          0.27,
+          0.2
+        ],
+        [
+          0.81,
+          0.08,
+          0.16,
+          0.04
+        ]
+      ],
+      "caption": {
+        "en": "YouTube is the example. Keep Is Opened selected, then Next.",
+        "ur": "یہاں YouTube مثال ہے۔ Is Opened منتخب رکھیں، پھر Next دبائیں۔",
+        "bn": "এখানে YouTube উদাহরণ। Is Opened নির্বাচিত রেখে Next চাপুন।"
+      },
+      "sha256": "e40ed0f67b12aa23269c8469fb26658712d9243b1e65e580ddab40a35fdf7288"
+    },
+    {
+      "id": "add-action",
+      "file": "add-action.webp",
+      "step": 2,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.05,
+          0.26,
+          0.9,
+          0.08
+        ]
+      ],
+      "caption": {
+        "en": "Tap Add Action.",
+        "ur": "Add Action دبائیں۔",
+        "bn": "Add Action চাপুন।"
+      },
+      "sha256": "543f3550ce1a8b7c4bd744323ca63e31d1f86675837e73a5642b42ccf99f1512"
+    },
+    {
+      "id": "find-easy-pause",
+      "file": "find-easy-pause.webp",
+      "step": 3,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.04,
+          0.744,
+          0.92,
+          0.07
+        ]
+      ],
+      "caption": {
+        "en": "Choose Heemu easy pause 16. Ignore Legacy actions. Search results may differ.",
+        "ur": "Heemu easy pause 16 منتخب کریں۔ Legacy ایکشن نہ چنیں۔ تلاش کی فہرست مختلف ہو سکتی ہے۔",
+        "bn": "Heemu easy pause 16 বেছে নিন। Legacy অ্যাকশন এড়িয়ে যান। সার্চের তালিকা আলাদা হতে পারে।"
+      },
+      "sha256": "5fdc65c49bd4b57ccd725dd5f31497262a79d2e0a5220169b609c85854ed463d"
+    },
+    {
+      "id": "app-parameter",
+      "file": "app-parameter.webp",
+      "step": 4,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.56,
+          0.17,
+          0.16,
+          0.045
+        ]
+      ],
+      "caption": {
+        "en": "Tap the blue App field inside Pause before App.",
+        "ur": "Pause before App میں نیلے App کو دبائیں۔",
+        "bn": "Pause before App-এর নীল App ঘরে চাপুন।"
+      },
+      "sha256": "ab7fadbfb845a56559eb5289658d93faf032ea7eb5ebb3d6170519ad48a1ab3b"
+    },
+    {
+      "id": "parameter-selected",
+      "file": "parameter-selected.webp",
+      "step": 4,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.08,
+          0.21,
+          0.3,
+          0.045
+        ]
+      ],
+      "caption": {
+        "en": "Choose the same app as the trigger. No If or Otherwise is needed.",
+        "ur": "ٹرگر والی ایپ ہی منتخب کریں۔ If یا Otherwise شامل نہ کریں۔",
+        "bn": "ট্রিগারের একই অ্যাপ বেছে নিন। If বা Otherwise যোগ করতে হবে না।"
+      },
+      "sha256": "cb49626873042c9287e99d22236a9e508bc40c98bcdf824b74028bec330dadf1"
+    },
+    {
+      "id": "ask-before-running",
+      "file": "ask-before-running.webp",
+      "step": 5,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.04,
+          0.59,
+          0.92,
+          0.08
+        ]
+      ],
+      "caption": {
+        "en": "Turn Ask Before Running off.",
+        "ur": "Ask Before Running بند کریں۔",
+        "bn": "Ask Before Running বন্ধ করুন।"
+      },
+      "sha256": "55ff64dbf3c0c6b6bfaa3ef132db4b8976f1eafe922e476ae75abbbf395fcd20"
+    },
+    {
+      "id": "dont-ask",
+      "file": "dont-ask.webp",
+      "step": 5,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.51,
+          0.61,
+          0.34,
+          0.05
+        ]
+      ],
+      "caption": {
+        "en": "Confirm Don’t Ask.",
+        "ur": "Don’t Ask کی تصدیق کریں۔",
+        "bn": "Don’t Ask নিশ্চিত করুন।"
+      },
+      "sha256": "0bc085d40e7237f48e764f0db2f0082d20c40cb9ee2b52345877218775ce2e0e"
+    },
+    {
+      "id": "save-automation",
+      "file": "save-automation.webp",
+      "step": 5,
+      "flow": "ios16",
+      "device": "iPhone X · iOS 16",
+      "width": 591,
+      "height": 1280,
+      "highlights": [
+        [
+          0.04,
+          0.59,
+          0.92,
+          0.08
+        ],
+        [
+          0.81,
+          0.08,
+          0.16,
+          0.04
+        ]
+      ],
+      "caption": {
+        "en": "Ask Before Running is off. Tap Done. Notify When Run is optional.",
+        "ur": "Ask Before Running بند ہے۔ Done دبائیں۔ Notify When Run اختیاری ہے۔",
+        "bn": "Ask Before Running বন্ধ। Done চাপুন। Notify When Run ঐচ্ছিক।"
+      },
+      "sha256": "3ea3d2ef67b3b905fc078ea1bf5eb9cbd3379b05bb0165caac5ceaa0b08dead4"
+    },
+    {
+      "id": "automation-tab",
+      "file": "automation-tab.webp",
+      "step": 0,
+      "flow": "modern",
+      "device": "iPhone 13 Pro Max · iOS 26",
+      "width": 740,
+      "height": 1600,
+      "highlights": [
+        [
+          0.41,
+          0.92,
+          0.21,
+          0.05
+        ],
+        [
+          0.85,
+          0.05,
+          0.11,
+          0.05
+        ]
+      ],
+      "caption": {
+        "en": "Open Automation and tap +. The existing entries in this example are not required.",
+        "ur": "Automation کھول کر + دبائیں۔ مثال میں موجود پرانی آٹومیشنز ضروری نہیں۔",
+        "bn": "Automation খুলে + চাপুন। উদাহরণের পুরোনো অটোমেশনগুলো দরকার নেই।"
+      },
+      "sha256": "9a67e4065f1f58691210ca173c64f84d8a9c4dffca478f311a7478c343c2637f"
+    },
+    {
+      "id": "run-immediately",
+      "file": "run-immediately.webp",
+      "step": 1,
+      "flow": "modern",
+      "device": "iPhone 13 Pro Max · iOS 26",
+      "width": 740,
+      "height": 1600,
+      "highlights": [
+        [
+          0.74,
+          0.22,
+          0.18,
+          0.03
+        ],
+        [
+          0.18,
+          0.39,
+          0.19,
+          0.1
+        ],
+        [
+          0.05,
+          0.6,
+          0.9,
+          0.07
+        ]
+      ],
+      "caption": {
+        "en": "Choose one app, Is Opened and Run Immediately.",
+        "ur": "ایک ایپ، Is Opened اور Run Immediately منتخب کریں۔",
+        "bn": "একটি অ্যাপ, Is Opened ও Run Immediately বেছে নিন।"
+      },
+      "sha256": "bc13210fdf7befe4c2d4d5c0a7d47202a9a29d6b7076b9ff874fb41e70962ed2"
+    },
+    {
+      "id": "modern-app-selected",
+      "file": "modern-app-selected.webp",
+      "step": 1,
+      "flow": "modern",
+      "device": "iPhone 13 Pro Max · iOS 26",
+      "width": 740,
+      "height": 1600,
+      "highlights": [
+        [
+          0.74,
+          0.22,
+          0.2,
+          0.03
+        ],
+        [
+          0.05,
+          0.6,
+          0.9,
+          0.07
+        ],
+        [
+          0.79,
+          0.072,
+          0.16,
+          0.046
+        ]
+      ],
+      "caption": {
+        "en": "YouTube is selected. Tap Next. The Back Tap banner is unrelated to setup.",
+        "ur": "YouTube منتخب ہے۔ Next دبائیں۔ Back Tap بینر کا سیٹ اپ سے تعلق نہیں۔",
+        "bn": "YouTube বেছে নেওয়া হয়েছে। Next চাপুন। Back Tap ব্যানার সেটআপের অংশ নয়।"
+      },
+      "sha256": "95820e3ba67a0b783b68022ff4ffdb0ad2642079ee49878b52fa86c34f53eda3"
+    },
+    {
+      "id": "modern-find-easy-pause",
+      "file": "modern-find-easy-pause.webp",
+      "step": 3,
+      "flow": "modern",
+      "device": "iPhone 13 Pro Max · iOS 26",
+      "width": 740,
+      "height": 1600,
+      "highlights": [
+        [
+          0.035,
+          0.75,
+          0.46,
+          0.13
+        ]
+      ],
+      "caption": {
+        "en": "Choose Heemu easy pause, without 16. Older saved shortcuts may also appear.",
+        "ur": "Heemu easy pause منتخب کریں، جس کے نام میں 16 نہیں۔ پرانے محفوظ شارٹ کٹس بھی نظر آ سکتے ہیں۔",
+        "bn": "16 ছাড়া Heemu easy pause বেছে নিন। পুরোনো সংরক্ষিত শর্টকাটও দেখা যেতে পারে।"
+      },
+      "sha256": "f1495a3bb24a098e71548facb55c94d718690d311591e0f9acaadb39110f5d40"
+    }
+  ]
+}
