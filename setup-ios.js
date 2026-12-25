@@ -28,8 +28,11 @@ document.querySelectorAll('button.capture').forEach(button => {
     opener = button;
     caption.textContent = button.closest('figure').querySelector('figcaption').textContent;
     const image = document.createElement('div');
-    image.className = button.className;
-    if (button.hasAttribute('style')) image.setAttribute('style', button.getAttribute('style'));
+    const showOriginal = button.classList.contains('original-action');
+    image.className = showOriginal ? 'capture' : button.className;
+    if (!showOriginal && button.hasAttribute('style')) {
+      image.setAttribute('style', button.getAttribute('style'));
+    }
     [...button.children].forEach(child => image.appendChild(child.cloneNode(true)));
     image.querySelector('img').loading = 'eager';
     body.replaceChildren(image);
